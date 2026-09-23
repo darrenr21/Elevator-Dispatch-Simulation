@@ -13,11 +13,11 @@ This project simulates a single elevator in a 10-floor building and compares thr
 
 ## Dispatch Strategies
 
-**SWEEP** — moves in one direction picking up and dropping off passengers along the way, then reverses when there are no more targets ahead. Similar to the SCAN algorithm in disk scheduling.
+**SWEEP** : moves in one direction picking up and dropping off passengers along the way, then reverses when there are no more targets ahead. Similar to the SCAN algorithm in disk scheduling.
 
-**ORDER** — always goes to whoever called the elevator first, ignoring the current positions of everyone else in the queue.
+**ORDER** : always goes to whoever called the elevator first, ignoring the current positions of everyone else in the queue.
 
-**CLOSEST** — always goes to whichever waiting passenger is nearest to the elevator's current floor.
+**CLOSEST** : always goes to whichever waiting passenger is nearest to the elevator's current floor.
 
 ---
 
